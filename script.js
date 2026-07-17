@@ -1,5 +1,3 @@
-<script>
-      document.querySelector("h1").onclick = () => {
-        alert("You clicked the title!");
-      };
-</script>
+document.querySelector("h4").onclick = () => {
+  alert("You clicked the text!");
+};
